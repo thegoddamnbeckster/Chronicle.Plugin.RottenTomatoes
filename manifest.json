@@ -1,0 +1,10 @@
+﻿{
+  "plugin_id": "chronicle.plugin.rottentomatoes",
+  "name": "Rotten Tomatoes",
+  "version": "1.0.0",
+  "author": "thegoddamnbeckster",
+  "description": "Chronicle metadata plugin for Rotten Tomatoes.",
+  "entry_type": "Chronicle.Plugin.RottenTomatoes.RottenTomatoesPlugin",
+  "min_chronicle_version": "0.6.0",
+  "supported_media_types": ["movie", "tv"]
+}
